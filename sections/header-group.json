@@ -16,9 +16,9 @@
       "settings": {
         "color_scheme": "",
         "height": 40,
-        "main_text": "FREE SHIPPING DEC 7-17",
+        "main_text": "<strong>FREE SHIPPING. DEC 7-17.</strong>",
         "enable_ticker": true,
-        "ticker_speed": 5,
+        "ticker_speed": 7,
         "ticker_pause_hover": true,
         "ticker_direction": "right_to_left",
         "link": ""
